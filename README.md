@@ -59,4 +59,4 @@ The first run detects and tracks every frame from scratch and caches the result 
 
 ## Paper
 
-`docs/football_analysis_research_paper.docx` — "Building an Automated Football Match Analysis System Using Computer Vision", Nehal Deepak Nemade, October 2025.
+`docs/football_analysis_research_paper.docx`: "Building an Automated Football Match Analysis System Using Computer Vision", Nehal Deepak Nemade, October 2025.
